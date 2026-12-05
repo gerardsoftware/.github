@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 216" role="img" aria-labelledby="title">
+<title id="title">Gerard Software | Developer tools and side projects</title>
+<defs><linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#10182a"/><stop offset="1" stop-color="#243058"/></linearGradient>
+<pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0v25" fill="none" stroke="#99aaf3" stroke-opacity=".13"/></pattern></defs>
+<rect width="960" height="216" rx="18" fill="url(#bg)"/>
+<path fill="url(#grid)" d="M520 1h422a17 17 0 0 1 17 17v180a17 17 0 0 1-17 17H520z"/>
+<rect x="1" y="1" width="958" height="214" rx="17" fill="none" stroke="#6579be" stroke-opacity=".55"/>
+<path d="M48 55h38" stroke="#82eed9" stroke-width="3" stroke-linecap="round"/>
+<text x="48" y="112" fill="#f8fbff" font-family="system-ui, sans-serif" font-size="52" font-weight="750" letter-spacing="-2">Gerard Software</text>
+<text x="50" y="153" fill="#bfcbed" font-family="system-ui, sans-serif" font-size="23">Developer tools &amp; side projects</text>
+<rect x="690" y="42" width="212" height="131" rx="13" fill="#0f1729" stroke="#687dbd" stroke-width="1.6"/>
+<path d="M691 73h210" stroke="#46577f"/>
+<g fill="#9eafe5"><circle cx="709" cy="58" r="3"/><circle cx="721" cy="58" r="3"/><circle cx="733" cy="58" r="3"/></g>
+<path d="m738 99 19 18-19 18m32 0h27" fill="none" stroke="#82eed9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M820 118h50m-50 12h31" stroke="#7385ba" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
